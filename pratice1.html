@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+          margin-bottom:50px;
+           
+        }
+      nav{
+        /* position: fixed; */
+    opacity: 1;
+    transition: all 0.4s ease;
+}
+
+nav.fade{
+    opacity: 0;
+    transform: translateY(-80%);
+}
+
+        nav,ul,li{
+            
+            padding-left: 40px;
+            display:flex;
+           
+         li{
+            padding-top: 30px;
+            width: 100px;
+             font-variant: small-caps;
+            font-size:large;
+            
+          }
+          button{
+            width: 200px;
+            height: 50px;
+           margin-top: 30px;
+           margin-left: 100px;
+           border-radius: 30px;
+           background: linear-gradient(90deg, #674dda 0%, #9a57a6 100%);
+           color: aliceblue;
+           font-size:medium;
+           font-variant: small-caps;
+           border: white;
+          }
+          
+        }
+        .cont{
+            background-image: url(back\ style.png);
+            background-size: calc(500px) ;
+           
+            margin-top: 200px;
+            margin-left: 80px;
+         h1{
+            font-weight: 100;
+            font-size: 60px;
+         }
+         h2{
+             font-size: 60px;
+            color:rgb(180, 77, 224);
+         }
+         p{
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-size:x-large;
+            width: 700px;
+            opacity: 0.7;
+         }
+        }
+        .box1{
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            column-gap: 90px;
+            img{
+                position:;
+                padding-top: 160px; 
+                
+        }
+        button{
+             width: 200px;
+            height: 50px;
+             border-radius: 30px;
+           background: linear-gradient(90deg, #674dda 0%, #9a57a6 100%);
+           color: aliceblue;
+           font-size:medium;
+           font-variant: small-caps;
+           border: white;
+        }
+    }
+       .slideshow img {
+      position: absolute;
+     
+      object-fit: cover;
+      opacity: -1;
+      animation: fade 15s infinite;
+    } 
+     .slideshow img:nth-child(1) {
+      animation-delay: 0s;
+    }
+
+    .slideshow img:nth-child(2) {
+      animation-delay: 2s;
+    }
+
+
+    
+
+     @keyframes fade {
+      0% {
+        opacity: 0;
+      }
+       30% {
+        opacity: 1;
+      }
+      
+        50% {
+        opacity: 1;
+      }
+
+      100% {
+        opacity: 0;
+      } 
+    } 
+    .mass {
+        padding-left:400px;
+       
+        button{
+       border: none;
+       background-color: rgb(211, 240, 244);
+       font-size: x-large;
+       font-style: italic;
+       width: 100px;
+       border-radius: 20px;
+       padding-top: 10px;
+      
+        }
+        p{
+            font-size:large;
+            opacity: 0.8;
+        }
+        
+       
+    }
+    .mass :hover{
+        cursor: pointer;
+        transition: all 0.2s ease;
+        transform: scale(1.1);
+    }
+    .box2{
+        padding-top: 50px;
+        justify-items: center;
+        font-size:xx-large;
+        font-family:serif;
+    img{
+        width: 200px;
+        padding-left: 140px;
+    }
+    
+    }
+    .box2 :hover{
+        cursor: pointer;
+        transition:all 0.1s ease ;
+        transform: scale(1.1);
+    }
+    .box3{
+        padding-top:100px;
+        padding-left: 50px;
+       
+        p{
+            color: #674dda;
+            font-size: x-large;
+        }
+       h1{
+            font-weight: 100;
+            font-size: 60px;
+         }
+         h2{
+             font-size: 60px;
+            color:rgb(180, 77, 224);
+         } 
+    }
+    .box4 :hover{
+        cursor: pointer;
+      transition: all 0.6s ease;
+      transform:scale(1.1);
+       
+    }
+    .box4{
+        background-color: rgb(231, 236, 236);
+        display: grid;
+        grid-template-columns: 2fr 2fr 2fr;
+      color: #000000;
+       column-gap: 30px;
+           row-gap: 30px;
+       text-align: center;
+       padding-top: 50px;
+       padding-bottom: 40px;
+       padding-left: 40px;
+       padding-right: 60px;
+       height: 500px;
+       border-radius: 30px;
+       
+       h3{
+       font-family: sans-serif;
+       font-size:x-large;
+       
+       }
+       p{
+        font-variant: small;
+        width: 400px;
+        padding-left: 30px;
+        font-size: larger;
+        opacity: 0.8;
+       }
+      .box5{
+        background-color: rgb(255, 255, 255);
+        border-radius: 30px;
+        
+        padding-top: 20px;
+      }
+       .box6{
+        background-color: rgb(255, 255, 255);
+        border-radius: 30px;
+         padding-top: 20px;
+      }
+       .box7{
+         background-color: rgb(255, 255, 255);
+        border-radius: 30px;
+         padding-top: 20px;
+      }
+       .box8{
+        background-color: rgb(255, 255, 255);
+        border-radius: 30px;
+         padding-top: 20px;
+      }
+       .box9{
+        background-color: rgb(255, 255, 255);
+        border-radius: 30px;
+         padding-top: 20px;
+      }
+       .box10{
+        background-color: rgb(255, 255, 255);
+        border-radius: 30px;
+         padding-top: 20px;
+      }
+    }
+   
+        
+    </style>
+</head>
+<body>
+     <nav> 
+     <img id="logo" src="roriri logo.png" width="230px">   
+        <ul>
+            <li>Services</li>
+            <li>Product</li>
+            <li>About</li>
+            <li>Intenship</li>
+            <li>Careers</li>
+        </ul>
+        <button>Free Consulation &rarr;</button>
+    </nav>
+    <br><br>
+    <div class="box1">
+    <div class="cont">
+        <h1>Innovation at the Core of<h2>Every Solution</h2><br> <p>Partner with us to enhance your business through our diverse services and discover the transformative power of our innovative products and trial solutions.</p>
+        <button>Free Consulation &rarr;</button></h1>
+     </div>
+  <div class="slideshow">
+    <img src="roriri company.png" width="500px">
+    <img src="roriri 01.png"  width="500px">
+  </div>
+    </div> 
+ <div class="mass">
+ <button> 100+ <p>Projects</p> </button>
+ <button>60+ <p>Projects</p> </button>
+ <button>7+<p>Years</p></button>
+</div>
+<div class="box2">
+ <p>Brands that trust us</p>
+ <img src="roriri 10.png"><img src="roriri 11.png"><img src="roriri 12.png"><img src="roriri 13.png">
+</div>
+<div class="box3">
+<p>What we do ?</p><h1>Innovative Solutions for</h1><h2>Business Success & Growth</h2>
+</div>
+<div class="box4">
+    <div class="box5">
+        <img src="grid1.png">
+        <h3>ERP Solutions</h3><p>Provides ERP solutions for organizations to streamline processes.</p>
+    </div>
+    <div class="box6">
+        <img src="grid2.png">
+        <h3>Web Applications</h3>
+        <p>Builds custom web applications tailored to your business needs.</p>
+    </div>
+    <div class="box7">
+        <img src="grid3.png">
+        <h3>App Development</h3>
+        <p>Develops mobile apps to enhance your digital presence.</p>
+    </div>
+    <div class="box8">
+        <img src="grid4.png">
+        <h3>UI/UX Designing</h3>
+        <p>Crafts intuitive and visually appealing user interfaces.</p>
+    </div>
+    <div class="box9">
+        <img src="gridt5.png">
+        <h3>Digital Marketing</h3>
+        <p>Enhances your online presence through effective strategies.</p>
+    </div>
+    <div class="box10">
+        <img src="grid6.png">
+        <h3>IT Consulting</h3>
+        <p>Offers expert IT consulting to optimize your operations.</p>
+    </div>
+</div>
+<div class="box20">
+    <div class="box21">
+        <img src="roriri logo.png" width="200px">
+        <p>Where Intelligence meets Innovation</p>
+       <p>(+91) 73389 41579</p>
+       <p>contact@roririsoft.com</p>
+    </div>
+    <div class="box22">
+        <h1>Head office</h1>
+        <p>RORIRI IT PARK, ,KALAKAD, Tirunelveli,</p>
+        <p>Tamilnadu, India - 627502</p>
+        <h5>follow us:</h5>
+        <img class="logo" src="all logo1.jpg" width="160px"><br><img class="pol" src="all logo2.jpg" width="160px">
+    </div>
+</div>
+</body>
+</html>
