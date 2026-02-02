@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="cursor.css">
+    <style>
+       
+        nav{
+           
+           padding-bottom: 30px;
+            background-color: rgb(255, 255, 255);
+            width: 1464px; 
+        }
+        nav,ul,li{
+            padding-left: 40px;
+            display:flex;
+          li{
+            padding-top: 30px;
+            width: 100px;
+             font-variant: small-caps;
+            font-size:large; 
+          }
+          button{
+            width: 200px;
+            height: 50px;
+           margin-top: 30px;
+           margin-left: 100px;
+           border-radius: 30px;
+           background: linear-gradient(90deg, #674dda 0%, #9a57a6 100%);
+           color: aliceblue;
+           font-size:medium;
+           font-variant: small-caps;
+           border: white;
+          
+          }
+        }
+        .cont{
+            background-image: url(back\ style.png);
+            background-size: calc(500px) ;
+           
+            margin-top: 90px;
+            margin-left: 80px;
+         h1{
+            font-weight: 100;
+            font-size: 60px;
+         }
+         h2{
+             font-size: 60px;
+            color:rgb(180, 77, 224);
+         }
+         p{
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-size:x-large;
+            width: 700px;
+            opacity: 0.7;
+         }
+        }
+        .box1{
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            column-gap: 90px;
+            
+        button{
+             width: 200px;
+            height: 50px;
+             border-radius: 30px;
+           background: linear-gradient(90deg, #674dda 0%, #9a57a6 100%);
+           color: aliceblue;
+           font-size:medium;
+           font-variant: small-caps;
+           border: white;
+           
+        }
+    }
+       .slideshow img {
+      position: absolute;
+     
+      object-fit: cover;
+      opacity: -1;
+      animation: fade 15s infinite;
+    } 
+     .slideshow img:nth-child(1) {
+      animation-delay: 0s;
+    }
+
+    .slideshow img:nth-child(2) {
+      animation-delay: 2s;
+    }
+     @keyframes fade {
+      0% {
+        opacity: 0;
+      }
+       30% {
+        opacity: 1;
+      }
+      
+        50% {
+        opacity: 1;
+      }
+
+      100% {
+        opacity: 0;
+      } 
+    } 
+    .mass {
+        padding-left:400px;
+       
+        button{
+       border: none;
+       background-color: rgb(211, 240, 244);
+       font-size: x-large;
+       font-style: italic;
+       width: 100px;
+       border-radius: 20px;
+        }
+        p{
+            font-size:large;
+            opacity: 0.8;
+        }
+    }
+    .mass :hover{
+        cursor: pointer;
+        transition: all 0.2s ease;
+        transform: scale(1.1);
+    }
+    .box2{
+        padding-top: 100px;
+        justify-items: center;
+        font-size:xx-large;
+        font-family:serif;
+    img{
+        width: 200px;
+        padding-left: 140px;
+    }
+    }
+    .box2 :hover{
+        cursor: pointer;
+        transition:all 0.1s ease ;
+        transform: scale(1.1);
+    }
+    .box3{
+        padding-top:100px;
+        padding-left: 50px;
+       
+        p{
+            color: #674dda;
+            font-size: xx-large;
+        }
+       h1{
+            font-weight: 30;
+            font-size: 60px;
+         }
+         h2{
+             font-size: 60px;
+            color:rgb(180, 77, 224);
+         } 
+    }
+    .box4 :hover{
+        cursor: pointer;
+      transition: all 0.6s ease;
+      transform:scale(1.1);
+       
+    }
+    .box4{
+        background-color: rgb(231, 236, 236);
+        display: grid;
+        grid-template-columns: 2fr 2fr 2fr;
+      color: #000000;
+       column-gap: 30px;
+           row-gap: 30px;
+       text-align: center;
+       padding-top: 50px;
+       padding-bottom: 40px;
+       padding-left: 40px;
+       padding-right: 60px;
+       height: 500px;
+       border-radius: 30px;
+       
+       h3{
+       font-family: sans-serif;
+       font-size:x-large;
+       
+       }
+       p{
+        font-variant: small;
+        width: 400px;
+        padding-left: 30px;
+        font-size: larger;
+        opacity: 0.8;
+       }
+      .box5{
+        background-color: rgb(255, 255, 255);
+        border-radius: 30px;
+        
+        padding-top: 20px;
+      }
+       .box6{
+        background-color: rgb(255, 255, 255);
+        border-radius: 30px;
+         padding-top: 20px;
+      }
+       .box7{
+         background-color: rgb(255, 255, 255);
+        border-radius: 30px;
+         padding-top: 20px;
+      }
+       .box8{
+        background-color: rgb(255, 255, 255);
+        border-radius: 30px;
+         padding-top: 20px;
+      }
+       .box9{
+        background-color: rgb(255, 255, 255);
+        border-radius: 30px;
+         padding-top: 20px;
+      }
+       .box10{
+        background-color: rgb(255, 255, 255);
+        border-radius: 30px;
+         padding-top: 20px;
+      }
+    }
+   .box20{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    justify-items: center;
+    background-color: #000000;
+    color: aliceblue;
+    height: 330px;
+    padding-top: 40px;
+    p{
+        color: #674dda;
+    }
+   }
+  .box30{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-items: center;height: 500px;
+    padding-top: 50px;
+  }
+  .box31{
+    height: 500px;
+      h3{
+            color: #674dda;
+            font-size: xx-large;
+        }
+       h1{
+            font-weight: 100;
+            font-size: 60px;
+         }
+         h2{
+            padding-top: 50px;
+             
+            color:rgb(180, 77, 224);
+         } 
+         p{
+            font-size: larger;
+            font-family: sans-serif;
+            opacity: 0.6;
+         }
+  }
+  .qr{
+    padding-top: 30px;
+    justify-items: center;
+    font-size: larger;
+  } 
+  .qr :hover{
+    cursor: pointer;
+    transition: all 0.3s ease;
+    transform: scale(0.9);
+  }
+  .box35{
+     display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-items: center;
+    padding-top: 50px;
+    padding-bottom: 50px;
+   column-gap: 30px;
+    padding-right: 50px;
+    padding-left: 50px;
+  }   
+  .box36{
+      p{
+           opacity: 0.6;
+            font-size: xx-large;
+        }
+       h1{
+           
+           
+         }
+         h2{
+             font-size: 30px;
+            color:rgb(180, 77, 224);
+         } 
+          h3{
+            color: #674dda;
+            font-size: xx-large;
+        }
+  }   
+  .box37{
+    padding-top: 100px;
+    font-size:medium;
+    h1{
+        font-size:x-large;
+    }
+    h2{
+          color: #674dda;
+            font-size: x-large;
+    }
+    p{
+       width:700px;
+        font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif ;
+    }
+  }
+  .box39{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-items: center;
+    column-gap: 50px;
+    row-gap: 50px;
+    padding-right: 50px;
+    padding-left: 50px;
+   
+   
+   
+    img{
+      border-radius: 30px;
+     margin-left: 50px;
+    }
+    h5{
+        font-size:larger;
+    }
+    p{
+        font-size: larger;
+        opacity: 0.7;
+    }
+  }
+  .box39 :hover{
+    img{
+         cursor: pointer;
+      transition: all 0.8s ease;
+      transform:scale(0.9);
+    }
+  }
+  .box50{
+    padding-left: 80px;
+     h1{
+        font-size:xx-large;
+       font-style:oblique;
+     }
+    h2{
+           color:rgb(169, 57, 216);
+            font-size: xx-large;
+            font-weight: 100px;
+           
+    }
+   h3{
+   font-weight: ;
+   font-size: larger;
+     color: #674dda;
+   }
+  }
+  .box40{
+     background-color: rgb(233, 255, 255);
+    padding-top: 50px;
+    
+  }
+   .box41{
+    padding-top: 50px;
+     background-color: rgb(233, 255, 255);
+  }
+   .box43{
+     padding-top: 50px;
+     background-color: rgb(233, 255, 255);
+  }
+   .box42{
+     padding-top: 50px;
+     background-color: rgb(233, 255, 255);
+  }
+  .box55{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    justify-items: center;
+    padding-top: 100px;
+   padding-bottom: 50px;
+   img{
+   border-radius: 30px;
+   }
+   h2{
+    font-size: x-large;
+    font-weight: 200;
+    color: #674dda;
+   }
+   p{
+    opacity: 0.7;
+    font-size: larger;
+   }
+  }
+  .box55 :hover{
+    img{
+          cursor: pointer;
+      transition: all 0.6s ease;
+      transform:scale(1.1);
+    }
+  }
+  .box51{
+    padding-top: 50px;
+    padding-left: 50px;
+    h3{
+        font-size: xx-large ;
+        color: #b724d1;
+    
+    }
+    h1{
+      font-style: italic;
+    }
+  }
+  .box53{
+   padding-left: 60px;
+  }
+  .box60{
+    padding-top: 50px;
+    padding-bottom: 50px;
+    padding-left: 20px;
+    padding-right: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-items: center;
+    column-gap: 30px;
+  .garden1{
+      border-radius: 50px;
+      width: 700px;
+      padding-top: 20px;
+    }
+  }
+  .box61{
+    h5{
+      color: #c257e9;
+     font-size: xx-large;
+     font-style: oblique;
+    
+    }
+    p{
+      font-size: larger;
+     font-style: inherit;
+     opacity: 0.8;
+    }
+
+  }
+  .id{
+   border-radius: 50px;
+   
+  }
+  .group:hover{
+    cursor: pointer;
+    transform: scale( 1.1);
+    transition: all 0.3s ease;
+  }
+  
+
+ 
+    </style>
+</head>
+<body>
+     <nav> 
+     <img id="logo" src="roriri logo.png" width="230px">   
+        <ul>
+            <li>Services</li>
+            <li>Product</li>
+            <li>About</li>
+            <li>Intenship</li>
+            <li>Careers</li>
+        </ul>
+        <button>Free Consulation &rarr;</button>
+    </nav>
+    <br><br>
+    <div class="box1">
+    <div class="cont">
+        <h1>Innovation at the Core of<h2>Every Solution</h2><br> <p>Partner with us to enhance your business through our diverse services and discover the transformative power of our innovative products and trial solutions.</p>
+        <button>Free Consulation &rarr;</button></h1>
+     </div>
+  <div class="slideshow">
+    <img src="roriri company.png" width="500px">
+    <img src="roriri 01.png"  width="500px">
+  </div>
+    </div> 
+ <div class="mass">
+ <button> 100+ <p>Projects</p> </button>
+ <button>60+ <p>Projects</p> </button>
+ <button>7+<p>Years</p></button>
+</div>
+<div class="box2">
+ <p>Brands that trust us</p>
+ <img src="roriri 10.png"><img src="roriri 11.png"><img src="roriri 12.png"><img src="roriri 13.png">
+</div>
+<div class="box3">
+<p>What we do ?</p><h1>Innovative Solutions for</h1><h2>Business Success & Growth</h2>
+</div>
+<div class="box4">
+    <div class="box5">
+        <img src="grid1.png">
+        <h3>ERP Solutions</h3><p>Provides ERP solutions for organizations to streamline processes.</p>
+    </div>
+    <div class="box6">
+        <img src="grid2.png">
+        <h3>Web Applications</h3>
+        <p>Builds custom web applications tailored to your business needs.</p>
+    </div>
+    <div class="box7">
+        <img src="grid3.png">
+        <h3>App Development</h3>
+        <p>Develops mobile apps to enhance your digital presence.</p>
+    </div>
+    <div class="box8">
+        <img src="grid4.png">
+        <h3>UI/UX Designing</h3>
+        <p>Crafts intuitive and visually appealing user interfaces.</p>
+    </div>
+    <div class="box9">
+        <img src="gridt5.png">
+        <h3>Digital Marketing</h3>
+        <p>Enhances your online presence through effective strategies.</p>
+    </div>
+    <div class="box10">
+        <img src="grid6.png">
+        <h3>IT Consulting</h3>
+        <p>Offers expert IT consulting to optimize your operations.</p>
+    </div>
+</div>
+<div class="box35">
+    <div class="box36">
+        <h3>About</h3>
+        <h2>The Story of</h2>
+        <h1>Roriri Soft</h1>
+        <p>A Growing Company with Clear Vision.</p>
+        <img class="group" src="roriri group.png" width="700px">
+    </div>
+    <div class="box37">
+        <h1>Over 7+ Years of</h1>
+        <h2>Driving Innovation Excellence</h2>
+        <p>Pioneering transformative solutions for over 7 years, delivering innovation, quality, and success across industries with cutting-edge technology expertise.</p><br><br>
+        <h1>80+ Clients</h1>
+        <h2>Trusting Us</h2>
+        <p>Our diverse client base spans across industries, each benefiting from our innovative solutions and dedication to success.</p><br><br>
+        <h1>100+ Successful</h1>
+        <h2>Projects Delivered</h2>
+        <p>We take pride in completing over 100 projects that showcase our expertise in delivering results-driven solutions.</p>
+        
+    </div>
+</div><br><br>
+<div class="box50">
+ <h3>Our Products</h3>
+    <h2>Excellence from</h2>
+    <h1>Concept to Completion</h1>
+    </div>
+<div class="box39">
+<div class="box40">
+    <h5>Nexemy</h5>
+    <p>Empower Learning, Anywhere
+Take control of your education with a modern e-learning platform. Nexemy offers personalized courses, real-time progress tracking, and engaging content to help students and professionals achieve their goals—on their schedule, at their pace.</p>
+</div>
+<div class="box41">
+    <img src="atten 1.png" width="550px">
+    <h5>Roriri’s Attendance App</h5>
+    <p>Attendance, Simplified for Everyone
+Revolutionize attendance tracking with Roriri’s easy-to-use app. From marking attendance to generating detailed reports, our app ensures accuracy and saves valuable time for organizations, schools, and teams alike.</p>
+</div>
+<div class="box42">
+    <img src="atten2.png" width="550px">
+    <h5>Referral Dashboard</h5>
+    <p>Grow Your Network, Reward Success
+Track and manage referral campaigns effortlessly with an intuitive dashboard. Monitor performance, reward advocates, and drive business growth with actionable insights and seamless integrations.</p>
+</div>
+<div class="box43">
+    <img src="atten3.png" width="550px">
+    <h5>Sales Management Dashboard</h5>
+    <p>Maximize Your Sales Potential
+Actionable insights into your sales pipeline with a powerful dashboard. From lead tracking to revenue forecasting, manage your team’s performance and boost productivity—all in one place.</p>
+</div>
+</div>
+<div class="box51">
+    <h3>Latest Blog & Articles</h3>
+    <h1>The latest insights youneed to know</h1>
+</div>
+     <div class="box55">
+ <div class="box52">
+    <img src="tent1.png" width="380px">
+    <p>13 June 2024</p>
+    <h2>Where Innovation Meets Intelligence !</h2>
+ </div>  
+ <div class="box53" >
+    <img src="tent2.png" width="380px">
+    <p>10 September 2024</p>
+    <h2>Celebrating Achievements and Charting the Future</h2>
+ </div>
+ <div class="box54">
+    <img src="tent3.png" width="380px">
+    <p>14 December 2024</p>
+    <h2>Redefining Customer Service Excellence</h2>
+ </div>
+</div>
+<div class="box60">
+  <img class="garden1" src="Garden.jpg" width="500px">
+  <div class="box61">
+    <h5>South India's First Farm-Based IT Company</h5>
+    <h1>A Harmony of Technology and Nature</h1> 
+   <p>Nestled within 8 acres of lush greenery, surrounded by a thriving ecosystem of coconut trees and the scenic beauty of the Western Ghats, Our company stands as a unique blend of innovation and nature.</p>
+   <br><br>
+   <p>As South India's first farm-based IT company, we take pride in fostering sustainable practices while driving technological excellence.</p>
+  </div>
+</div>
+<img class="id" src="roriri head.png" width="1498px">
+
+
+
+
+
+
+ <div class="box30">
+ <div class="box31">
+    <h3>Contact Us</h3>
+    <h1>Get in touch with us today</h1>
+    <p>Reach out to explore endless possibilities with Roriri Software Solutions!</p>
+    <h2>Follow Us:</h2>
+    <img src="fb instanlogo.png" width="300px">
+ </div>
+ <div class="qr">
+ <img  src="qr.jpeg" width="300Px" ><p>Scan This QR</p>
+ </div>
+ </div>
+<div class="box20">
+    <div class="box21">
+        <img src="roriri2.png" width="200px">
+        <p>Where Intelligence meets Innovation</p>
+       <p>(+91) 73389 41579</p>
+       <p>contact@roririsoft.com</p>
+    </div>
+    <div class="box22">
+        <h1>Head office</h1>
+        <p>RORIRI IT PARK, ,KALAKAD, Tirunelveli,</p>
+        <p>Tamilnadu, India - 627502</p>
+        <h5>follow us:</h5>
+        <img class="logo" src="all logo1.jpg" width="160px">
+    </div>
+    <div class="box23">
+        <h1>Company</h1>
+        <p>E-Brochure</p>
+        <p>Careers</p>
+        <p>Intenship</p>
+        <p>Products</p>
+    </div>
+    <div class="box24">
+        <h1>Services</h1>
+        <p>ERP Solution</p>
+        <p>Web Development</p>
+        <p>Mobile App Development</p>
+        <p>Digital Marketing</p>
+        
+    </div>
+   <div class="cursor"></div>
+   
+
+   <script>
+   const cursor = document.querySelector('.cursor');
+   document.addEventListener('mousemove', e=> {
+        cursor.setAttribute("style","top: "+(e.pageY - 10)+"px; left: "+(e.pageX - 10)+"px;")
+   })
+   document.addEventListener('click' ,() =>{
+    cursor.classList.add("expand");
+
+   
+   setTimeout(() => {
+       cursor.classList.remove("expand");
+    } ,500)
+   })
+   </script>
+</div>
+</body>
+</html>
